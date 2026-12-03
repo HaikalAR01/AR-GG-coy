@@ -1,2 +1,2 @@
-# Rangkaian AR sederhana
+# 3d Transistor npn bc547
 
